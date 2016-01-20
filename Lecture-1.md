@@ -65,3 +65,4 @@ Two pictures from [Molecular Genetics](http://www.amazon.com/Molecular-Genetics-
 Average | Variance
 :----|:------------
 ![](https://galaxyproject.org/bmmb554/luria.png) | ![](https://galaxyproject.org/bmmb554/stent.png)
+`Fig. 6-4` | `Table 6-1 From Stent (Molecular Genetics)`
