@@ -4,7 +4,7 @@ In this lecture we follow the trajectory of time beginning from XIX century to t
 
 ## What to read?
 
-### Classical publication
+### Classical publications
 
 Year | Publication
 ----:|:------------
@@ -26,7 +26,7 @@ Year | Publication
 
 ### Publication highlight | The fluctuation test
 
-In a truly collaborative spirit a german physicist [Max Delbrück](http://www.nobelprize.org/nobel_prizes/medicine/laureates/1969/delbruck-facts.html) joined forces with an italian microbiologist [Salvador Luria](http://www.nobelprize.org/nobel_prizes/medicine/laureates/1969/luria-facts.html) to prove the stochastic nature of mutations and to reject "the last stroghold of Lamarckism". This [classical work](http://www.bx.psu.edu/~anton/bioinf1-2014/delbruck-luria-1943.pdf) was published in 1943 in journal 
+In a truly collaborative spirit a german physicist [Max Delbrück](http://www.nobelprize.org/nobel_prizes/medicine/laureates/1969/delbruck-facts.html) joined forces with an italian microbiologist [Salvador Luria](http://www.nobelprize.org/nobel_prizes/medicine/laureates/1969/luria-facts.html) to prove the stochastic nature of mutations and to reject "the last stroghold of Lamarckism". This [classical work](http://www.bx.psu.edu/~anton/bioinf1-2014/delbruck-luria-1943.pdf) was published in 1943 in journal _Genetics_. Here we re-examine some of the fundamental aspects of this work. In this we occasionally rely on examples from a classical textbook on [Molecular Genetics](http://www.amazon.com/Molecular-Genetics-Introductory-Gunther-Stent/dp/0716700484) by Gunther Stent. 
 
 It has been know for some time that:
 
