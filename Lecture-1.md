@@ -1,4 +1,4 @@
-| History: Genetics and Molecular Biology | [Slides](https://speakerdeck.com/nekrut/bmmb554-2016-lecture-1)
+#| History: Genetics and Molecular Biology | [Slides](https://speakerdeck.com/nekrut/bmmb554-2016-lecture-1)
 
 In this lecture we follow the trajectory of time beginning from XIX century to the middle of the XX-th. 
 
