@@ -61,5 +61,7 @@ Average | Variance
 The behaviour of ratio of `variance/average` is critical to distinguishing between hypothesis (1) and (2). If (1) is true we expect low fluctuation and the ratio will be close to 1. If (2) is true the variation will be considerable and the ratio will be much higher than one. This is because 
 
 Two pictures from [Molecular Genetics](http://www.amazon.com/Molecular-Genetics-Introductory-Gunther-Stent/dp/0716700484) below explains the idea.
+
 Average | Variance
+:----|:------------
 ![](https://galaxyproject.org/bmmb554/luria.png) | ![](https://galaxyproject.org/bmmb554/stent.png)
