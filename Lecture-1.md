@@ -54,8 +54,9 @@ This will not be quite the same for hypothesis (2) since the number of cells car
 Delbück and Luria's experience with estimating such ratio has proven to be difficult as they were experiencing great fluctuation in the number of `R` cells. They have subsequently realized that such fluctuation was in fact an indirect indication that the mutation hypothesis is likely true. Delbrück has developed a theoretical framework predicting the distribution of mutant phenotypes for both hypotheses. [Stent](http://www.amazon.com/Molecular-Genetics-Introductory-Gunther-Stent/dp/0716700484) provides the following elegant description of Delbück's reasonong. It is based on measuring the variance in the number of resistant colonies across a number of replicates. Suppose there are _`C`_ _E. coli_ replicates (cultures) started from a single `S` bacterium. Each is grown for _`g`_ generations, and each accumulates _`N`_ = `2`<sup>_`g`_</sup> cells as a result. The entire content of each culture is then spread over agar plate saturated with the phage. The number _`n`_ of `R` colonies is then counted. If _`n`_<sub>_`j`_</sub> is the number of `R` colonies from culture _`j`_ the mean number of resistant colonies the variance of the number of resistant colonies are:
 
 Average | Variance
-----:|:------------
+:----|:------------
 ![](https://galaxyproject.org/bmmb554/average.png) | ![](https://galaxyproject.org/bmmb554/variance.png)
+ | `From Stent (Molecular Genetics)`
 
 _`n(avg)`_ = `sum
 
