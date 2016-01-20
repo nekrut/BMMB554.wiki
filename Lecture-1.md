@@ -33,13 +33,24 @@ It has been know for some time that:
 * Bacteria sensitive (infectable) by phage becomes resistant as a result of exposure to bacteriophage
 * The resistance is preserved when descendants of these cells are incubated
 
-How can this be possible? There are two possibilities:
+### Acquired resistance vs. spontaneous mutation: Two hypothesis
 
-* direct action of phage on bacteria triggers "acquisition" of resistance
-* some cells in a population already have a mutation conferring the resistance and the exposure to the phage merely brings carriers of such mutations to prominence by killing off all sensitive cells. 
+1. direct action of phage on bacteria triggers "acquisition" of resistance
+2. some cells in a population already have a mutation conferring the resistance and the exposure to the phage merely brings carriers of such mutations to prominence by killing off all sensitive cells. 
 
+How can we distinguish between these two alternative hypothesis. Let's try to put hypothesis (1) into quantitative framework:
 
+* There are two bacterial phenotypes: 
+ - `S` - sensitive (is lysed by the phage)
+ - `R` - resistant (is not lysed and does not absorb phage)
+* Bacterial population progresses from a single cell to _`N`_ cells
+* The probability of changing from `S` to `R` is _`a`_
 
+So, if one grows `S` bacteria in a culture and then plates them on agar containing excess of phage, where will be _`n`_ of `R` colonies, where _`n`_ = _`aN`_. Since we can estimate _`n`_ directly (by counting) and _`N`_ is also known (a function of the number of generations) the fraction of `R` individuals in a population is going to be same for all stages of the population:
+_`n/N`_ = _`a`_
 
+This will not be quite the same for hypothesis (2) since the number of cells carrying the resistance mutation will differ depending on when in population history they occurred and how many generation have passed since their occurrence. After _`g`_ generations there will be _`N`_ = `2`<sup>_`g`_</sup> cells. Consequently, if the probability of mutation is _`a`_, then by _`i`_-th generation there will be _`a`_`2`<sup>_`i`_</sup> cells carrying mutations and we can arrive to the ratio of _`n/N`_ = _`ga`_
 
+Delbück is Luria's experience with estimating such ratio has proven to be difficult as they were experiencing great fluctuation in the number of `R` cells. They have subsequently realized that such fluctuation was in fact an indirect proof of this mutation hypothesis. Delbrück has developed a theoretical framework predicting the distribution of mutant phenotypes both hypothesis. 
 
+![](https://galaxyproject.org/bmmb554/luria.png)
