@@ -56,7 +56,7 @@ Delbück and Luria's experience with estimating such ratio has proven to be diff
 Average | Variance
 :----|:------------
 ![](https://galaxyproject.org/bmmb554/average.png) | ![](https://galaxyproject.org/bmmb554/variance.png)
-`Notation 6-3 | `Notation 6-4 from Stent (Molecular Genetics)`
+`Notation 6-3` | `Notation 6-4 from Stent (Molecular Genetics)`
 
 The behaviour of ratio of `variance/average` is critical to distinguishing between hypothesis (1) and (2). If (1) is true we expect low fluctuation and the ratio will be close to 1. If (2) is true the variation will be considerable and the ratio will be much higher than one. This is because 
 
