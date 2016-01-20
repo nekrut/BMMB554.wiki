@@ -51,7 +51,13 @@ _`n/N`_ = _`a`_
 
 This will not be quite the same for hypothesis (2) since the number of cells carrying the resistance mutation will differ depending on when in population history they occurred and how many generation have passed since their occurrence. After _`g`_ generations there will be <br>_`N`_ = `2`<sup>_`g`_</sup><br> cells. Consequently, if the probability of mutation is _`a`_, then by _`i`_-th generation there will be <br>_`a`_`2`<sup>_`i`_</sup><br> cells carrying mutations and we can arrive to the ratio of <br>_`n/N`_ = _`ga`_
 
-Delbück and Luria's experience with estimating such ratio has proven to be difficult as they were experiencing great fluctuation in the number of `R` cells. They have subsequently realized that such fluctuation was in fact an indirect indication that the mutation hypothesis is likely true. Delbrück has developed a theoretical framework predicting the distribution of mutant phenotypes for both hypotheses. [Stent](http://www.amazon.com/Molecular-Genetics-Introductory-Gunther-Stent/dp/0716700484) provides the following elegant description of Delbück's reasonong. It is based on measuring the variance in the number of resistant colonies across a number of replicates. Suppose there are _`C`_ _E. coli_ cultures started from a single `S` bacterium. Each is grown for _`g`_ generations, and each accumulates _`N`_ = `2`<sup>_`g`_</sup> cells as a result. 
+Delbück and Luria's experience with estimating such ratio has proven to be difficult as they were experiencing great fluctuation in the number of `R` cells. They have subsequently realized that such fluctuation was in fact an indirect indication that the mutation hypothesis is likely true. Delbrück has developed a theoretical framework predicting the distribution of mutant phenotypes for both hypotheses. [Stent](http://www.amazon.com/Molecular-Genetics-Introductory-Gunther-Stent/dp/0716700484) provides the following elegant description of Delbück's reasonong. It is based on measuring the variance in the number of resistant colonies across a number of replicates. Suppose there are _`C`_ _E. coli_ replicates (cultures) started from a single `S` bacterium. Each is grown for _`g`_ generations, and each accumulates _`N`_ = `2`<sup>_`g`_</sup> cells as a result. The entire content of each culture is then spread over agar plate saturated with the phage. The number _`n`_ of `R` colonies is then counted. If _`n`_<sub>_`j`_</sub> is the number of `R` colonies from culture _`j`_ the mean number of resistant colonies the variance of the number of resistant colonies are:
+
+Average | Variance
+----:|:------------
+![](https://galaxyproject.org/bmmb554/average.png) | ![](https://galaxyproject.org/bmmb554/variance.png)
+
+_`n(avg)`_ = `sum
 
 Two pictures from [Molecular Genetics](http://www.amazon.com/Molecular-Genetics-Introductory-Gunther-Stent/dp/0716700484) below explains the idea.
 
