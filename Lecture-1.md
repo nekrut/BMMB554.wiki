@@ -1,6 +1,8 @@
-# 1 | History: Genetics and Molecular Biology
+| History: Genetics and Molecular Biology
 
 In this lecture we follow the trajectory of time beginning from XIX century to the middle of the XX-th. 
+
+http://speakerdeck.com/oembed.json?url=https://speakerdeck.com/nekrut/topic-1-bmmb554
 
 ## What to read?
 
