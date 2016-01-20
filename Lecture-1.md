@@ -2,7 +2,7 @@
 
 In this lecture we follow the trajectory of time beginning from XIX century to the middle of the XX-th. 
 
-![](http://speakerdeck.com/oembed.json?url=https://speakerdeck.com/nekrut/topic-1-bmmb554)
+![(http://speakerdeck.com/oembed.json?url=https://speakerdeck.com/nekrut/topic-1-bmmb554)](https://speakerdeck.com/nekrut/topic-1-bmmb554)
 
 ## What to read?
 
