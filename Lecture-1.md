@@ -51,6 +51,7 @@ _`n/N`_ = _`a`_
 
 This will not be quite the same for hypothesis (2) since the number of cells carrying the resistance mutation will differ depending on when in population history they occurred and how many generation have passed since their occurrence. After _`g`_ generations there will be _`N`_ = `2`<sup>_`g`_</sup> cells. Consequently, if the probability of mutation is _`a`_, then by _`i`_-th generation there will be _`a`_`2`<sup>_`i`_</sup> cells carrying mutations and we can arrive to the ratio of _`n/N`_ = _`ga`_
 
-Delbück is Luria's experience with estimating such ratio has proven to be difficult as they were experiencing great fluctuation in the number of `R` cells. They have subsequently realized that such fluctuation was in fact an indirect proof of this mutation hypothesis. Delbrück has developed a theoretical framework predicting the distribution of mutant phenotypes both hypothesis. 
+Delbück is Luria's experience with estimating such ratio has proven to be difficult as they were experiencing great fluctuation in the number of `R` cells. They have subsequently realized that such fluctuation was in fact an indirect proof of this mutation hypothesis. Delbrück has developed a theoretical framework predicting the distribution of mutant phenotypes both hypothesis. Two pictures from [Molecular Genetics](http://www.amazon.com/Molecular-Genetics-Introductory-Gunther-Stent/dp/0716700484) below explains the idea.
 
 ![](https://galaxyproject.org/bmmb554/luria.png)
+![](https://galaxyproject.org/bmmb554/stent.png)
