@@ -56,7 +56,7 @@ Delbück and Luria's experience with estimating such ratio has proven to be diff
 Average | Variance
 :----|:------------
 ![](https://galaxyproject.org/bmmb554/average.png) | ![](https://galaxyproject.org/bmmb554/variance.png)
-`Notation 6-3` | `Notation 6-4 from Stent (Molecular Genetics)`
+`Notation 6-3` | `Notation 6-4 (from Stent's Molecular Genetics)`
 
 The behaviour of ratio of `variance/average` is critical to distinguishing between hypothesis (1) and (2). If (1) is true we expect low fluctuation and the ratio will be close to 1. If (2) is true the variation will be considerable and the ratio will be much higher than one. Look at Fig. 1 below. 
 * In pane A (Hypothesis 1) phage induces changes in the bacteria upon plating and because the probability of changing from `S` to `R` is the same for all cells we would see approximately the same number of `R` cells. The mean here is `2.5` and the variance/mean ratio is `1.1`.  
@@ -65,6 +65,6 @@ The behaviour of ratio of `variance/average` is critical to distinguishing betwe
 Figure 1 | Table 1
 :----|:------------
 ![](https://galaxyproject.org/bmmb554/luria.png) | ![](https://galaxyproject.org/bmmb554/stent.png)
-`Fig. 6-4` | `Table 6-1 from Stent (Molecular Genetics)`
+`Fig. 6-4` | `Table 6-1 (from Stent's Molecular Genetics)`
 
-Table 1 settles this issues. Here one can a significant fluctuation across 20 independent experiments with the main of `11.3` and variance/mean ratio of `61`. This table also show the result of plating aliquots from a bulk culture. In this case 10 ml culture was incubated for the same duration as the 20 independent cultures. Small amount from this culture wete then plated on 10 independent plates. Because these cells share their genetic ancestry there is very little variation across these platings. 
+Table 1 settles these issues. Here one can a significant fluctuation across 20 independent experiments with the main of `11.3` and variance/mean ratio of `61`. This table also show the result of plating aliquots from a bulk culture. In this case 10 ml culture was incubated for the same duration as the 20 independent cultures. Small amount from this culture wete then plated on 10 independent plates. Because these cells share their genetic ancestry there is very little variation across these platings. 
