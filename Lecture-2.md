@@ -20,8 +20,7 @@ Year | Publication
 1973 | Recombinant plasmids - [Cohen & Boyer](http://www.pnas.org/content/70/11/3240.full.pdf+html)
 1975 | Reversing the dogma - [Temin, Dulbrecco, & Baltimore](http://www.nobelprize.org/nobel_prizes/medicine/laureates/1975/)
 1977 | DNA seq - [Sanger, Nicklen, & Coulson](http://www.pnas.org/content/74/12/5463.full.pdf?sid=10f99e49-8cf6-440f-b1da-df83a62f1d56)
-1978 | Restruction enzymes - [Arber, Smith, & Nathans](http://www.nobelprize.org/nobel_prizes/medicine/laureates/1978/), also see [this]
-(http://nar.oxfordjournals.org/content/42/1/3.full.pdf+html)
+1978 | Restruction enzymes - [Arber, Smith, & Nathans](http://www.nobelprize.org/nobel_prizes/medicine/laureates/1978/), also see [this](http://nar.oxfordjournals.org/content/42/1/3.full.pdf+html)
 1985 | PCR - [Saiki et al.](http://www.sciencemag.org/content/230/4732/1350.short)
 1997 | Genome sequencing: Shotgun is good - [Weber & Meyers](http://genome.cshlp.org/content/7/5/401.full)
 1997 | Genome sequencing: Shotgun is bad - [Green](http://genome.cshlp.org/content/7/5/410.full)
