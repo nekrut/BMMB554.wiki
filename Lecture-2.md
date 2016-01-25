@@ -6,6 +6,8 @@ In this lecture we follow the trajectory of time beginning from XIX century to t
 
 ### Classical publications
 
+Year | Publication
+----:|:------------
 1949 | [Pauling et al.](http://profiles.nlm.nih.gov/MM/B/B/R/L/_/mmbbrl.pdf)
 1953 | [Watson & Crick](http://www.bx.psu.edu/~anton/bioinf1-2014/watsoncrick.pdf)
 1957 | [Ingram](http://www.nature.com/nature/journal/v180/n4581/pdf/180326a0.pdf)
