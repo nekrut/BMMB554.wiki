@@ -1,6 +1,6 @@
 # History: From Molecular Biology to Genomics  | [Slides](https://speakerdeck.com/nekrut/bmmb554-2016-lecture-2)
 
-In this lecture we follow the trajectory of time beginning from XIX century to the middle of the XX-th. 
+In this lecture we will go from 1949 to 2001 in 90 minutes - a great challenge!
 
 ## What to read?
 
