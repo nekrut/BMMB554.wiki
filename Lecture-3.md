@@ -95,15 +95,15 @@ can be represented as a genome path
 
 In this path a suffix of a 3-mer is equal to prefix of the next 3-mer. In other words if we do not know the genome path (which we really never do in real life) can define one by connect two 3-mers if suffix of one is equal to the prefix of the other:
 
-4.7
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.7.png)
 
 Since, once again, we do not know the sequence of the genome, all we have is a lexicographically sorted list of 3-mers:
 
-4.8 
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.8.png)
 
 In essence, we are looking a path in a graph that visits every node (3-mer) once. Such path is called [Hamiltonial path](https://en.wikipedia.org/wiki/Hamiltonian_path) and it may not be unique:
 
-4.9
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.9.png)
 
 ## de Bruijn graphs
 
@@ -119,19 +119,19 @@ TAA AAT ATG TGC GCC CCA CAT ATG TGG GGG GGA GAT ATG TGT GTT
 
 According to de Bruijn's logic we will assign 3-mers to _edges_ instead or _nodes_. 
 
-4.12
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.12.png)
 
 This graph can be simplified by gluing identical nodes together:
 
-4.13
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.13.png)
 
 This will also significantly simplify the adjacency matrix:
 
-4.14
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.14.png)
 
 Because we now represent _k_-mers as edges, our problem has morphed into finding a path that visits every _edge_ once, or an [Eulerian Path](https://en.wikipedia.org/wiki/Eulerian_path):
 
-4.15
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.15.png)
 
 ## The seven bridges of Köninsberg
 
@@ -166,6 +166,9 @@ EulerianCycle(Graph)
         return Cycle
 ```
 
-4.22 - 4.23
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.22.png)
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.23.png)
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.24.png)
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.25.png)
 
 
