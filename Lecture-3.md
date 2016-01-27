@@ -166,6 +166,8 @@ EulerianCycle(Graph)
         return Cycle
 ```
 
+The figures below use Campeau and Pevzner's ant named _Leo_ to illustrate recursive nature of funding a Eulerian path:
+
 ![](http://www.bx.psu.edu/~anton/bioinf-images/4.22.png)
 ![](http://www.bx.psu.edu/~anton/bioinf-images/4.23.png)
 ![](http://www.bx.psu.edu/~anton/bioinf-images/4.24.png)
