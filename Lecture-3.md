@@ -111,3 +111,31 @@ In essence, we are looking a path in a graph that visits every node (3-mer) once
 
 [![](http://www.bx.psu.edu/~anton/bioinf-images/deBruijn.png)](http://www.nature.com/nbt/journal/v29/n11/abs/nbt.2023.html)
 
+This problem is equivalent to a string reconstruction problem we were demonstrating above: finding a _k_-universal string is equivalent to finding a Hamiltonian path in an overlap graph constructed from all _k_-mers. Yet finding hamiltonian path in a really large graph (representing a read genome) is not a tractable problem. Instead de Bruijn decided to represent _k_-mer composition in a graph using a slightly different logic. Again, suppose we have a "genome" `TAATGCCATGGGATGTT` split in a collection of 3-mers:
+
+```
+TAA AAT ATG TGC GCC CCA CAT ATG TGG GGG GGA GAT ATG TGT GTT
+```
+
+According to de Bruijn's logic we will assign 3-mers to _edges_ instead or _nodes_. 
+
+4.12
+
+This graph can be simplified by gluing identical nodes together:
+
+4.13
+
+This will also significantly simplify the adjacency matrix:
+
+4.14
+
+Because we now represent _k_-mers as edges, our problem has morphed into finding a path that visits every _edge_ once, or an [Eulerian Path](https://en.wikipedia.org/wiki/Eulerian_path):
+
+4.15
+
+## The seven bridges of Köninsberg
+
+| Köninsberg and Euler | 
+|----------------------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/koninsberg.png)|
+|From [Campeau, Pevzner, and Tesler](http://www.nature.com/nbt/journal/v29/n11/abs/nbt.2023.html#close) (a) A map of old Königsberg, in which each area of the city is labeled with a different color point. (b) The Königsberg Bridge graph, formed by representing each of four land areas as a node and each of the city's seven bridges as an edge.|
