@@ -139,3 +139,29 @@ Because we now represent _k_-mers as edges, our problem has morphed into finding
 |----------------------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/koninsberg.png)|
 |From [Campeau, Pevzner, and Tesler](http://www.nature.com/nbt/journal/v29/n11/abs/nbt.2023.html#close) (a) A map of old Königsberg, in which each area of the city is labeled with a different color point. (b) The Königsberg Bridge graph, formed by representing each of four land areas as a node and each of the city's seven bridges as an edge.|
+
+## Euler's Theorem
+
+Some definitions:
+
+ * `Balanced node - a node where the number of incoming edges is equal to the number of outgoing edges` 
+ * `Balanced graph - a graph where all nodes are balanced`
+ * `Strongly connected graph - any node can be reached from any other node`
+
+Euler's Theorem:
+
+```
+Every balanced, strongly connected directed graph is Eulerian.
+```
+
+## Finding Eulerian cycle
+
+```
+EULERIANCYCLE(Graph)
+        form a cycle Cycle by randomly walking in Graph (don't visit the same edge twice!)
+        while there are unexplored edges in Graph
+            select a node newStart in Cycle with still unexplored edges
+            form Cycle’ by traversing Cycle (starting at newStart) and then randomly walking 
+            Cycle ← Cycle’
+        return Cycle
+```
