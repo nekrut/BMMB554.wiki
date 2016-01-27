@@ -91,7 +91,7 @@ The following string reconstruction:
 
 can be represented as a genome path
 
-4.6
+![](http://www.bx.psu.edu/~anton/bioinf-images/4.6.png)
 
 In this path a suffix of a 3-mer is equal to prefix of the next 3-mer. In other words if we do not know the genome path (which we really never do in real life) can define one by connect two 3-mers if suffix of one is equal to the prefix of the other:
 
@@ -157,7 +157,7 @@ Every balanced, strongly connected directed graph is Eulerian.
 ## Finding Eulerian cycle
 
 ```
-EULERIANCYCLE(Graph)
+EulerianCycle(Graph)
         form a cycle Cycle by randomly walking in Graph (don't visit the same edge twice!)
         while there are unexplored edges in Graph
             select a node newStart in Cycle with still unexplored edges
@@ -165,3 +165,7 @@ EULERIANCYCLE(Graph)
             Cycle ← Cycle’
         return Cycle
 ```
+
+4.22 - 4.23
+
+
