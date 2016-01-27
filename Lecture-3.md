@@ -109,5 +109,5 @@ In essence, we are looking a path in a graph that visits every node (3-mer) once
 
 [Nicolaas de Bruijn](https://en.wikipedia.org/wiki/Nicolaas_Govert_de_Bruijn) was interested in constructing _k_-universal strings for an arbitrary value of _k_. A _k_-universal string contains every possible _k_-mer only once:
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/deBruijn.png) 
+[![](http://www.bx.psu.edu/~anton/bioinf-images/deBruijn.png)](http://www.nature.com/nbt/journal/v29/n11/abs/nbt.2023.html)
 
