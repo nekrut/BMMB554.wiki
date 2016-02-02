@@ -149,7 +149,7 @@ Because we now represent _k_-mers as edges, our problem has morphed into finding
 |Eulerian paths for the 15 3-mers|
 |--------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/4.15.png)|
-|Numbering of edges provides a way to reconstruct the original "genome".(Fig. 4.15 from CP)|
+|Numbering of edges provides a way to reconstruct the original "genome". (Fig. 4.15 from CP)|
 
 ## The seven bridges of Köninsberg
 
