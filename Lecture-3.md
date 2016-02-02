@@ -90,6 +90,7 @@ The following string reconstruction:
 ```
 
 can be represented as a genome path:
+
 |Genome path|
 |-----------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/4.6.png)|
