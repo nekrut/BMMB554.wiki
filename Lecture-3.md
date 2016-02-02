@@ -1,6 +1,6 @@
 # Genome Assembly: An introduction  | [Slides](https://speakerdeck.com/nekrut/bmmb554-2016-lecture-3)
 
-Genome assembly is a difficult subject. It is especially challenging to describe it without using formal mathematical reasoning. Fortunately, others have been extremely successful in achieving this goal. Perhaps the best explanation of genome  assembly logic for biological audiences was published by [Pevzner and Compeau](http://www.amazon.com/Bioinformatics-Algorithms-Active-Learning-Approach/dp/0990374602). This lecture is heavily based on [Chapter 4](https://youtu.be/Lqyh9RD5BSc?list=PLQ-85lQlPqFNGdaeGpV8dPEeSm3AChb6L). 
+Genome assembly is a difficult subject. It is especially challenging to describe it without using formal mathematical reasoning. Fortunately, others have been extremely successful in achieving this goal. Perhaps the best explanation of genome  assembly logic for biological audiences was published by [Pevzner and Compeau](http://www.amazon.com/Bioinformatics-Algorithms-Active-Learning-Approach/dp/0990374602). This lecture is heavily based on [Chapter 4](https://youtu.be/Lqyh9RD5BSc?list=PLQ-85lQlPqFNGdaeGpV8dPEeSm3AChb6L) from this great book. 
 
 ## Reconstructing strings and _k_-mers
 
@@ -32,7 +32,7 @@ Now let's apply it to slightly longer "genome" with the following 3-mer composit
 ```
 AAT ATG ATG ATG CAT CCA GAT GCC GGA GGG GTT TAA TGC TGG TGT
 ``` 
-
+`TAA` looks like a great beginning and we are continuing:
 ```
 1 TAA
 2  AAT
@@ -89,21 +89,27 @@ The following string reconstruction:
    TAATGCCATGGATGTT
 ```
 
-can be represented as a genome path
+can be represented as a genome path:
+|Genome path|
+|-----------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.6.png)|
+|Trimers composing the TAATGCCATGGGATGTT sequence represented as the "genome" path. Fig. 4.6 from CP|
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/4.6.png)
+In this path a suffix of a 3-mer is equal to prefix of the next 3-mer. In other words, if we do not know the genome path (which we really never do in real life), we can try to define one by connecting two 3-mers if suffix of one is equal to the prefix of the other:
 
-In this path a suffix of a 3-mer is equal to prefix of the next 3-mer. In other words if we do not know the genome path (which we really never do in real life) can define one by connect two 3-mers if suffix of one is equal to the prefix of the other:
+|Overlap graph|
+|-------------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.7.png)|
+|All possible overlap connections for our 3-mer collection. Fig. 4.7 from CP|
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/4.7.png)
+In essence, we are looking a path in a graph that visits every node (3-mer) once. Such path is called [Hamiltonial path](https://en.wikipedia.org/wiki/Hamiltonian_path) and it may not be unique. For example for our 3-mer collection there two possible Hamiltonian paths:
 
-Since, once again, we do not know the sequence of the genome, all we have is a lexicographically sorted list of 3-mers:
+|Hamiltonian paths for the 15 3-mers|
+|------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.9a.png)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.9b.png)|
+|Edges spelling "genomes" `TAATGCCATGGGATGTT` and `TAATGGGATGCCATGTT` are highlighted in black|
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/4.8.png)
-
-In essence, we are looking a path in a graph that visits every node (3-mer) once. Such path is called [Hamiltonial path](https://en.wikipedia.org/wiki/Hamiltonian_path) and it may not be unique:
-
-![](http://www.bx.psu.edu/~anton/bioinf-images/4.9.png)
 
 ## de Bruijn graphs
 
