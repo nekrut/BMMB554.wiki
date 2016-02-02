@@ -94,14 +94,14 @@ can be represented as a genome path:
 |Genome path|
 |-----------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/4.6.png)|
-|Trimers composing the TAATGCCATGGGATGTT sequence represented as the "genome" path. Fig. 4.6 from CP|
+|Trimers composing the TAATGCCATGGGATGTT sequence represented as the "genome" path. (Fig. 4.6 from CP)|
 
 In this path a suffix of a 3-mer is equal to prefix of the next 3-mer. In other words, if we do not know the genome path (which we really never do in real life), we can try to define one by connecting two 3-mers if suffix of one is equal to the prefix of the other:
 
 |Overlap graph|
 |-------------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/4.7.png)|
-|All possible overlap connections for our 3-mer collection. Fig. 4.7 from CP|
+|All possible overlap connections for our 3-mer collection. (Fig. 4.7 from CP)|
 
 In essence, we are looking a path in a graph that visits every node (3-mer) once. Such path is called [Hamiltonial path](https://en.wikipedia.org/wiki/Hamiltonian_path) and it may not be unique. For example for our 3-mer collection there two possible Hamiltonian paths:
 
@@ -109,8 +109,7 @@ In essence, we are looking a path in a graph that visits every node (3-mer) once
 |------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/4.9a.png)|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/4.9b.png)|
-|Edges spelling "genomes" `TAATGCCATGGGATGTT` and `TAATGGGATGCCATGTT` are highlighted in black|
-
+|Edges spelling "genomes" `TAATGCCATGGGATGTT` and `TAATGGGATGCCATGTT` are highlighted in black. (Fig. 4.9. from CP)|
 
 ## de Bruijn graphs
 
@@ -118,19 +117,26 @@ In essence, we are looking a path in a graph that visits every node (3-mer) once
 
 [![](http://www.bx.psu.edu/~anton/bioinf-images/deBruijn.png)](http://www.nature.com/nbt/journal/v29/n11/abs/nbt.2023.html)
 
-This problem is equivalent to a string reconstruction problem we were demonstrating above: finding a _k_-universal string is equivalent to finding a Hamiltonian path in an overlap graph constructed from all _k_-mers. Yet finding hamiltonian path in a really large graph (representing a read genome) is not a tractable problem. Instead de Bruijn decided to represent _k_-mer composition in a graph using a slightly different logic. Again, suppose we have a "genome" `TAATGCCATGGGATGTT` split in a collection of 3-mers:
+This problem is equivalent to a string reconstruction problem demonstrated above: finding a _k_-universal string is equivalent to finding a Hamiltonian path in an overlap graph constructed from all _k_-mers. Yet finding hamiltonian path in a really large graph (representing a read genome) is not a tractable problem. Instead de Bruijn decided to represent _k_-mer composition in a graph using a slightly different logic. Again, suppose we have a "genome" `TAATGCCATGGGATGTT` split in a collection of 3-mers:
 
 ```
 TAA AAT ATG TGC GCC CCA CAT ATG TGG GGG GGA GAT ATG TGT GTT
 ```
 
-According to de Bruijn's logic we will assign 3-mers to _edges_ instead or _nodes_. 
+We will assign 3-mers to _edges_ instead or _nodes_:
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/4.12.png)
+|_k_-mers as edges|
+|--------| 
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.12.png)|
+|Edges represented by 3-mers connect nodes representing the overlaps. (Fig. 4.12 from CP)|
 
 This graph can be simplified by gluing identical nodes together:
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/4.13.png)
+|Gluing the nodes|
+|----|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.13a.png)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.13b.png)|
+|Here the complexity of the graph is reduced by first gluing redundant `AT` nodes (red).|
 
 This will also significantly simplify the adjacency matrix:
 
