@@ -144,13 +144,12 @@ This graph can be simplified by gluing identical nodes together:
 |![](http://www.bx.psu.edu/~anton/bioinf-images/4.13f.png)|
 |And, finally the two `GG` nodes are resolved (green).(Fig. 4.13 from CP)|
 
-This will also significantly simplify the adjacency matrix:
-
-![](http://www.bx.psu.edu/~anton/bioinf-images/4.14.png)
-
 Because we now represent _k_-mers as edges, our problem has morphed into finding a path that visits every _edge_ once, or an [Eulerian Path](https://en.wikipedia.org/wiki/Eulerian_path):
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/4.15.png)
+|Eulerian paths for the 15 3-mers|
+|--------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.15.png)|
+|Numbering of edges provides a way to reconstruct the original "genome".(Fig. 4.15 from CP)|
 
 ## The seven bridges of Köninsberg
 
