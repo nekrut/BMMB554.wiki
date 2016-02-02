@@ -136,7 +136,13 @@ This graph can be simplified by gluing identical nodes together:
 |----|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/4.13a.png)|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/4.13b.png)|
-|Here the complexity of the graph is reduced by first gluing redundant `AT` nodes (red).|
+|Here the complexity of the graph is reduced by first gluing redundant `AT` nodes (red)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.13c.png)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.13d.png)|
+|Next, `TG` nodes are merged (blue)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.13e.png)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/4.13f.png)|
+|And, finally the two `GG` nodes are resolved (green).(Fig. 4.13 from CP)|
 
 This will also significantly simplify the adjacency matrix:
 
