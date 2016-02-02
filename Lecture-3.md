@@ -1,6 +1,6 @@
 # Genome Assembly: An introduction  | [Slides](https://speakerdeck.com/nekrut/bmmb554-2016-lecture-3)
 
-Genome assembly is a difficult subject. It is especially challenging to describe it without using formal mathematical reasoning. Fortunately, others have been extremely successful in achieving this goal. Perhaps the best explanation of genome  assembly logic for biological audiences was published by [Pevzner and Compeau](http://www.amazon.com/Bioinformatics-Algorithms-Active-Learning-Approach/dp/0990374602). This lecture is heavily based on [Chapter 4](https://youtu.be/Lqyh9RD5BSc?list=PLQ-85lQlPqFNGdaeGpV8dPEeSm3AChb6L) from this great book (DOT language representation for figures is [here](https://github.com/nekrut/BMMB554/tree/master/graphviz)). 
+<font color="green">Genome</font> assembly is a difficult subject. It is especially challenging to describe it without using formal mathematical reasoning. Fortunately, others have been extremely successful in achieving this goal. Perhaps the best explanation of genome  assembly logic for biological audiences was published by [Pevzner and Compeau](http://www.amazon.com/Bioinformatics-Algorithms-Active-Learning-Approach/dp/0990374602). This lecture is heavily based on [Chapter 4](https://youtu.be/Lqyh9RD5BSc?list=PLQ-85lQlPqFNGdaeGpV8dPEeSm3AChb6L) from this great book (DOT language representation for figures is [here](https://github.com/nekrut/BMMB554/tree/master/graphviz)). 
 
 ## Reconstructing strings and _k_-mers
 
