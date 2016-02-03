@@ -197,3 +197,8 @@ G -3 -1  1  1  2
 Now we can backtrack through the matrix:
 
 ![](http://www.bx.psu.edu/~anton/bioinf-images/backtrack.png)
+
+The gap penalties will have the following effects:
+
+![](http://www.bx.psu.edu/~anton/bioinf-images/gap_penalties.png)
+
