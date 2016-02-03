@@ -145,3 +145,7 @@ Now let's get into a multi(2)-dimensional world beautifully elaborated in Jones 
 |-----|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/6.3.png)|
 |Figure 6.3 from [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)|
+
+Let's formalize this a bit:
+
+ * city = _n_ x _m_
