@@ -13,8 +13,8 @@ The rows correspond to sequences from two different species. The columns represe
 
 |Conservation = function|
 |---------------------|
-|![](http://www.bx.psu.edu/~anton/bioinf-images/cons-dubchak.png)|
-|![](http://www.bx.psu.edu/~anton/bioinf-images/cons-ucsc.png)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/cons_dubchak.png)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/cons_ucsc.png)|
 |Figure 4.1. Top = Dubchak et al. ([2000](http://www.ncbi.nlm.nih.gov/pubmed/10984448)). Bottom = [UCSC Genome Browser](http://genome.ucsc.edu)|
 
 As we shall see aligning biological sequences is not an easy task. First, let's talk about some algorithmic issues. 
