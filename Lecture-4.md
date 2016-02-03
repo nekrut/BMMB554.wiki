@@ -24,4 +24,34 @@ so:
 thus you ended up with 5 (`50` + `10` + 3x[`1`]) coins.
 
 Now (as suggested [here](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html)) suppose you are a cashier in a strange country where there is also a `21` cent coin is in circulation. By using the algorithm above you will still give your customer 5 coins, while the "correct" solution will certainly be giving him/her 3 `21` cent coins. So this algorithm simply does not work. 
+
+Let's rephrase the problem. The smallest number of coins summing up to $0.63 cents (in our strange country with a `21` cent coin) will be:
+
+ * a minimal collection of coins summing up to $0.62 plus a `1` cent coin
+ * a minimal collection of coins summing up to $0.58 plus a `5` cent coin
+ * a minimal collection of coins summing up to $0.53 plus a `10` cent coin
+ * a minimal collection of coins summing up to $0.42 plus a `21` cent coin
+ * a minimal collection of coins summing up to $0.38 plus a `25` cent coin
+ * a minimal collection of coins summing up to $0.13 plus a `50` cent coin
+
+|iteration 1|
+|-----------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/change1.png)|
+
+Next, for each of these possibilities we will repeat this again. For example for $0.62 will consider:
+
+ * a minimal collection of coins summing up to $0.61 plus a `1` cent coin
+ * a minimal collection of coins summing up to $0.57 plus a `5` cent coin
+ * a minimal collection of coins summing up to $0.52 plus a `10` cent coin
+ * a minimal collection of coins summing up to $0.41 plus a `21` cent coin
+ * a minimal collection of coins summing up to $0.37 plus a `25` cent coin
+ * a minimal collection of coins summing up to $0.12 plus a `50` cent coin
+
+|iteration 2|
+|-----------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/change2.png)|
+
+and so on...
+
+
  
