@@ -9,6 +9,13 @@ A C - G T C G T - C
 A C T G C C - T A C
 ```
 
-The rows correspond to sequences from two different species. The columns represent nucleotides that are related by descent. During evolution sites that were once present in the common ancestor can be changed or deleted. An additional bases can only be inserted. The goal of alignment is to identify maximum (longest) common subsequence between DNA (or protein) fragments being compared. As we shall see it is not an easy task.
+The rows correspond to sequences from two different species. The columns represent nucleotides that are related by descent. During evolution sites that were once present in the common ancestor can be changed or deleted. An additional bases can only be inserted. The goal of alignment is to identify maximum (longest) common subsequence between DNA (or protein) fragments being compared. As we shall see it is not an easy task. First, let's talk about some algorithmic issues. 
+
+## The change problem
+
+Suppose you are a cashier who's job is, generally speaking, to receive money and to give out change. Suppose that someone needs buys something that costs $9.37 and gives you a 10 dollar bill. You need to give $0.63 back in smallest possible number of coins. The US coin denominations are:
+```
+100 (1 dollar), 50 (half-dollar), 25 (quarter), 10 (dime), 5 (nickel), 1 (penny)
+```
 
  
