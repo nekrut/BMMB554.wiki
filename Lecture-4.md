@@ -143,5 +143,5 @@ Now let's get into a multi(2)-dimensional world beautifully elaborated in Jones 
 
 |Manhattan|
 |-----|
-|![](http://www.bx.psu.edu/~anton/bioinf-images/numCoins.png)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/6.3.png)|
 |Figure 6.3 from [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)|
