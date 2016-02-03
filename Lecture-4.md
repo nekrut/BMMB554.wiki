@@ -19,9 +19,9 @@ Suppose you are a cashier who's job is, generally speaking, to receive money and
 ```
 so:
  * you start with the largest coin smaller than the amount you need to give back = `50` 
- * repeat for the remaining $0.13 and select `10`
+ * repeat for the remaining $0.13 and select `10` :point_left: _recursion happens here_
  * finish with three `1` cent counts
 thus you ended up with 5 (`50` + `10` + 3x[`1`]) coins.
 
-
+Now (as suggested [here](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html)) suppose you are a cashier in a strange country where there is also a `21` cent coin is in circulation. By using the algorithm above you will still give your customer 5 coins, while the "correct" solution will certainly be giving him/her 3 `21` cent coins. So this algorithm simply does not work. 
  
