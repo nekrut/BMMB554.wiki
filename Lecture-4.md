@@ -180,7 +180,9 @@ You can see that wandering from the source may get us into a dead end. However, 
 
 The difference between the finding the longest path through a city and aligning sequences is that we can actually move diagonally "through" a "block". Also, the scoring is now dependent not on the number of attractions but on the fact whether sequences match each other at a given position or not. So computing a value for a cell in the dynamic programming matrix for global alignment problem will use the following logic:
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/dp_matrix_fill.png)
+|Moving|Scoring|Parameters|
+|------|-------|----------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/dp_matrix_fill.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/weight.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/params.png)|
 
 Let's consider `AGG` versus `AGAG`
 
