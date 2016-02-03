@@ -51,10 +51,11 @@ Next, for each of these possibilities we will repeat this again. For example for
 |-----------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/change2.png)|
 
-and so on... In other words at every iteration we are trying to find (here shown only for `1`, `5`, `10`, and `25` denominations, but you get the idea):
+and so on... You can see that this quickly becomes **very** inefficient. At every iteration we are trying to find (here shown only for `1`, `5`, `10`, and `25` denominations, but you get the idea):
 
 [![](http://www.bx.psu.edu/~anton/bioinf-images/numCoins.png)](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html)
 
+The following python code ([Jupyter notebook](https://github.com/nekrut/BMMB554/blob/master/python/bmmb554-lecture4.ipynb)) implements this approach:
 
  ```python
 def recMC(coinValueList,change):
@@ -70,3 +71,5 @@ def recMC(coinValueList,change):
 
 print(recMC([1,5,10,25],63))
 ```
+
+For `1`, `5`, `10`, and `25` denominations is will go through 67,716,925 recursive calls. 
