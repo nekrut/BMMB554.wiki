@@ -178,12 +178,14 @@ You can see that wandering from the source may get us into a dead end. However, 
 
 ## Global alignment of sequences
 
-|`AGG` versus `AGAG`|
-|-------------------|
-|```
-  A G A G
-A
-G
-G
+The difference between the finding the longest path through a city and aligning sequences is that we can actually move diagonally "through" a "block". Also, the scoring is now dependent not on the number of attractions but on the fact whether sequences match each other at a given position or not. So computing a value for a cell in the dynamic programming matrix for global alignment problem will use the following logic:
+
+![](http://www.bx.psu.edu/~anton/bioinf-images/dp_matrix_fill.png)
+
+Let's consider `AGG` versus `AGAG`
+
 ```
-|
+   A  G  A  G
+A  1 -1 -2 -3
+G -1  2  0 -1
+G -2  1
