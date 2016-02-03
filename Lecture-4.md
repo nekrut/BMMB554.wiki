@@ -161,3 +161,7 @@ Let's formalize this a bit:
 |![](http://www.bx.psu.edu/~anton/bioinf-images/6.4a.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/6.4b.png)|
 |The city | and a path. Figure 6.4 from [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)|
 
+The figure above provides a path from source to the sink, yet this path is not the longest. We can identify the optimal path recursively, but just like in the case if the change problem we will end up with a very inefficient code. Let's instead pre-fill our matrix using the following logic:
+
+![](http://www.bx.psu.edu/~anton/bioinf-images/filling_grid.png
+
