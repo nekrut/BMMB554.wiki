@@ -9,7 +9,7 @@ A C - G T C G T - C
 A C T G C C - T A C
 ```
 
-The rows correspond to sequences from two different species. The columns represent nucleotides that are related by descent. During evolution sites that were once present in the common ancestor can be changed or deleted. An additional bases can also be inserted or deleted. The goal of alignment is to identify maximum (longest) common subsequence between DNA (or protein) fragments being compared. This logic has grand implications. By simply aligning sequences we can learn a lot about this function:
+The rows correspond to sequences from two different species. The columns represent nucleotides that are related by descent. During evolution sites that were once present in the common ancestor can be changed or deleted. An additional bases can also be inserted or deleted. The goal of alignment is to identify maximum (longest) common subsequence between DNA (or protein) fragments being compared. This logic has grand implications. By simply aligning sequences we can learn a lot about their function:
 
 |Conservation = function|
 |---------------------|
@@ -17,7 +17,7 @@ The rows correspond to sequences from two different species. The columns represe
 |![](http://www.bx.psu.edu/~anton/bioinf-images/cons-ucsc.png)|
 |Figure 4.1. Top = Dubchak et al. ([2000](http://www.ncbi.nlm.nih.gov/pubmed/10984448)). Bottom = [UCSC Genome Browser](http://genome.ucsc.edu)|
 
-As we shall see it is not an easy task. First, let's talk about some algorithmic issues. 
+As we shall see aligning biological sequences is not an easy task. First, let's talk about some algorithmic issues. 
 
 ## The change problem
 
