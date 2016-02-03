@@ -53,7 +53,7 @@ Next, for each of these possibilities we will repeat this again. For example for
 
 and so on... In other words at every iteration we are trying to find:
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/change2.png)
+![](http://www.bx.psu.edu/~anton/bioinf-images/numCoins.png)
 
 
  
