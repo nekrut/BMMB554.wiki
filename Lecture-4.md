@@ -192,6 +192,7 @@ Let's consider `AGG` versus `AGAG`
 A -1  1  0 -1 -2
 G -2 -1  2  1  0
 G -3 -1  1  1  2
+```
 
 Now we can backtrack through the matrix:
 
