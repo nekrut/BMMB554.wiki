@@ -159,5 +159,5 @@ Let's formalize this a bit:
 |The city...|... and a path|
 |------|------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/6.4a.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/6.4b.png)|
-|The city | and a not so optimal path through it (it is **not** the longest path). Figure 6.4 from [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)|
+|The city | and a path. Figure 6.4 from [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)|
 
