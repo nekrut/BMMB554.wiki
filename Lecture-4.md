@@ -174,3 +174,15 @@ This will result in the following progression:
 |![](http://www.bx.psu.edu/~anton/bioinf-images/grid3.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/grid6.png)|
 |From [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)| |
 
+You can see that wandering from the source may get us into a dead end. However, backtracking from the sink will always get us to source along the longest path!
+
+## Global alignment of sequences
+
+|`AGG` versus `AGAG`|
+|-------------------|
+|```
+  A G A G
+A
+G
+G
+|
