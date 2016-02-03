@@ -146,6 +146,18 @@ Now let's get into a multi(2)-dimensional world beautifully elaborated in Jones 
 |![](http://www.bx.psu.edu/~anton/bioinf-images/6.3.png)|
 |Figure 6.3 from [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)|
 
+The goal of this game is to visit the maximum number of attractions along a stroll across Manhattan.
 Let's formalize this a bit:
 
- * city = _n_ x _m_
+ * city = _n_ x _m_ directed graph
+ * node = intersection
+ * edge = block
+ * edge weight = number of attractions along a city block
+ * start node = source
+ * end node = sink
+
+|The city...|... and a path|
+|------|------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/6.4a.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/6.4b.png)|
+|The city | and a not so optimal path through it (it is **not** the longest path). Figure 6.4 from [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)|
+
