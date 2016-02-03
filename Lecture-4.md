@@ -91,7 +91,7 @@ for amounts between `1` and `4`, we have no choice, since we have only pennies. 
 
 nickel wins (needs just 1 coin). From `6` to `9` we can either use all pennies (values will be 6, 7, 8, and 9) or a combination of nickel and pennies (values will be 2, 3, 4, 5). Again, smaller values win.
 
-Here is python implementation of this approach:
+Here is a python [implementation](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html) ([Jupyter notebook](https://github.com/nekrut/BMMB554/blob/master/python/bmmb554-lecture4.ipynb)) of this approach:
 
 ```python
 def dpMakeChange(coinValueList,change,minCoins,coinsUsed):
