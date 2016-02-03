@@ -56,4 +56,17 @@ and so on... In other words at every iteration we are trying to find (here shown
 [![](http://www.bx.psu.edu/~anton/bioinf-images/numCoins.png)](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html)
 
 
- 
+ ```python
+def recMC(coinValueList,change):
+   minCoins = change
+   if change in coinValueList:
+     return 1
+   else:
+      for i in [c for c in coinValueList if c <= change]:
+         numCoins = 1 + recMC(coinValueList,change-i)
+         if numCoins < minCoins:
+            minCoins = numCoins
+   return minCoins
+
+print(recMC([1,5,10,25],63))
+```
