@@ -202,3 +202,8 @@ The gap penalties will have the following effects:
 
 ![](http://www.bx.psu.edu/~anton/bioinf-images/gap_penalties.png)
 
+## Global versus local
+
+In real life global alignment is often meaningless, so local alignment should be used instead:
+
+![](http://www.bx.psu.edu/~anton/bioinf-images/g_vs_l.png)
