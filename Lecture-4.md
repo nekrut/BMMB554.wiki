@@ -172,4 +172,5 @@ This will result in the following progression:
 |![](http://www.bx.psu.edu/~anton/bioinf-images/grid1.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/grid2.png)|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/grid2.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/grid4.png)|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/grid3.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/grid6.png)|
+|From [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)| |
 
