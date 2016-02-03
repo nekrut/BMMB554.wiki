@@ -45,7 +45,7 @@ Let's rephrase the problem. The smallest number of coins summing up to $0.63 cen
 |iteration 1|
 |-----------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/change1.png)|
-|Figure 4.1|
+|Figure 4.2|
 
 Next, for each of these possibilities we will repeat this again. For example for $0.62 will consider:
 
@@ -59,7 +59,7 @@ Next, for each of these possibilities we will repeat this again. For example for
 |iteration 2|
 |-----------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/change2.png)|
-|Figure 4.2|
+|Figure 4.3|
 
 and so on... You can see that this quickly becomes **very** inefficient. At every iteration we are trying to find (here shown only for `1`, `5`, `10`, and `25` denominations, but you get the idea):
 
@@ -86,7 +86,7 @@ For `1`, `5`, `10`, and `25` denominations it will go through 67,716,925 recursi
 
 ## Dynamic programming
 
-Instead of starting from `63` cents and going down through the tree as shown in Fig. 4.2 we will instead compute the minimal number of coins for every value from 1 to 63. To save space, let's instead assume that we need to give 11 cents in change. Let's compute a dynamic programming array for minimal number of coins between 1 and 11:
+Instead of starting from `63` cents and going down through the tree as shown in Fig. 4.3 we will instead compute the minimal number of coins for every value from 1 to 63. To save space, let's instead assume that we need to give 11 cents in change. Let's compute a dynamic programming array for minimal number of coins between 1 and 11:
 
 ```
 Amount                   0  1  2  3  4  5  6  7  8  9 10 11
