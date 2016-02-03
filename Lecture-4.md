@@ -136,3 +136,12 @@ def main():
 
 main()
 ```
+
+## Manhattan Tourist Problem
+
+Now let's get into a multi(2)-dimensional world beautifully elaborated in Jones and Pevzner ([2004](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)) book:
+
+|Manhattan|
+|-----|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/numCoins.png)|
+|Figure 6.3 from [JP](http://www.amazon.com/Introduction-Bioinformatics-Algorithms-Computational-Molecular/dp/0262101068/)|
