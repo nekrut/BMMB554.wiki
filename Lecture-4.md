@@ -163,5 +163,12 @@ Let's formalize this a bit:
 
 The figure above provides a path from source to the sink, yet this path is not the longest. We can identify the optimal path recursively, but just like in the case if the change problem we will end up with a very inefficient code. Let's instead pre-fill our matrix using the following logic:
 
-![](http://www.bx.psu.edu/~anton/bioinf-images/filling_grid.png
+![](http://www.bx.psu.edu/~anton/bioinf-images/filling_grid.png)
+
+This will result in the following progression:
+
+|-----------|-------------|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/grid1.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/grid2.png)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/grid2.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/grid4.png)|
+|![](http://www.bx.psu.edu/~anton/bioinf-images/grid3.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/grid6.png)|
 
