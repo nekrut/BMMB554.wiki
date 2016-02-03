@@ -167,6 +167,7 @@ The figure above provides a path from source to the sink, yet this path is not t
 
 This will result in the following progression:
 
+|Creating paths|
 |-----------|-------------|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/grid1.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/grid2.png)|
 |![](http://www.bx.psu.edu/~anton/bioinf-images/grid2.png)|![](http://www.bx.psu.edu/~anton/bioinf-images/grid4.png)|
