@@ -17,5 +17,11 @@ Suppose you are a cashier who's job is, generally speaking, to receive money and
 ```
 100 (1 dollar), 50 (half-dollar), 25 (quarter), 10 (dime), 5 (nickel), 1 (penny)
 ```
+so:
+ * you start with the largest coin smaller than the amount you need to give back = `50` 
+ * repeat for the remaining $0.13 and select `10`
+ * finish with three `1` cent counts
+thus you ended up with 5 (`50` + `10` + 3x[`1`]) coins.
+
 
  
