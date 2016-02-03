@@ -187,7 +187,12 @@ The difference between the finding the longest path through a city and aligning 
 Let's consider `AGG` versus `AGAG`
 
 ```
-   A  G  A  G
-A  1 -1 -2 -3
-G -1  2  0 -1
-G -2  1
+      A  G  A  G
+   0 -1 -2 -3 -4
+A -1  1  0 -1 -2
+G -2 -1  2  1  0
+G -3 -1  1  1  2
+
+Now we can backtrack through the matrix:
+
+![](http://www.bx.psu.edu/~anton/bioinf-images/backtrack.png)
