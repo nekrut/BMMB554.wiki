@@ -11,8 +11,7 @@ Year | Publication
 2007 | [Errors in 454 data - Huse et al. ](http://genomebiology.com/content/pdf/gb-2007-8-7-r143.pdf)
 2010 | [Properties of 454 data - Balzer et al.](http://bioinformatics.oxfordjournals.org/content/26/18/i420.full.pdf+html)
 
-### Homework
-Provide the sequence described by [this flowgram](http://www.bx.psu.edu/~boris/bmmb554/flowgram-homework.pdf). Hint: the sequence is between 30 and 80 nucleotides long. Contact me if you have any questions.
+
 
 ## 2: Illumina sequencing: Chemistry and Molecular Biology | [Video](https://vimeo.com/121178846) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-illumina#) 
 
@@ -24,10 +23,8 @@ Year | Publication
 2011 | [Data quality 2 - Minoche et al.](http://genomebiology.com/content/pdf/gb-2011-12-11-r112.pdf)
 2011 | [Illumina pitfalls - Kircher et al.](http://www.biomedcentral.com/content/pdf/1471-2164-12-382.pdf)
 
-### Homework 
-**Contrast 454 and Illumina sequencing technologies side by side** (strategy, chemistry, output, uses, etc.). **Additionally**, answer the following: **Why does Illumina output reads of the same length, unlike 454?**
 
-## 3: IonTorrent semiconductor-based sequencing | [Video](
+## 3: IonTorrent semiconductor-based sequencing | [Video](https://vimeo.com/121289100) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-ion-torrent#)
 
 ### Reading
 Year | Publication
@@ -36,7 +33,7 @@ Year | Publication
 2011 | [Ion Torrent, Illumina, PacBio comparison - Quail et al.](http://www.biomedcentral.com/content/pdf/1471-2164-13-341.pdf)
 2013 | [Improving Ion Torrent Error Rates - Golar and Medvedev](http://bioinformatics.oxfordjournals.org/content/29/13/i344.full.pdf)
 
-## 3: PacBio Single Molecule Sequencing | [Video](https://vimeo.com/121289100) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-ion-torrent#) 
+## 4: PacBio Single Molecule Sequencing | [Video](https://vimeo.com/121289100) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-ion-torrent#) 
 
 ### Reading
 Year | Publication | :heavy_exclamation_mark:
@@ -51,5 +48,8 @@ Year | Publication | :heavy_exclamation_mark:
 
 `The` :heavy_exclamation_mark: `sign means that you **really** need to read this paper!`
 
-### Homework 
-In addition to sequence data (e.g., the succession of `A`s, `G`s, `T`s, and `C`s), what other information can be obtained from a PacBio run (:information_source: use [Flusberg et al. 2010](http://www.nature.com/nmeth/journal/v7/n6/pdf/nmeth.1459.pdf) article to answer this question).
+## Homework
+
+ 1. Provide the sequence described by [this flowgram](http://www.bx.psu.edu/~boris/bmmb554/flowgram-homework.pdf). Hint: the sequence is between 30 and 80 nucleotides long. Contact me if you have any questions.
+ 2. **Contrast 454 and Illumina sequencing technologies side by side** (strategy, chemistry, output, uses, etc.). **Additionally**, answer the following: **Why does Illumina output reads of the same length, unlike 454?**
+ 3. In addition to sequence data (e.g., the succession of `A`s, `G`s, `T`s, and `C`s), what other information can be obtained from a PacBio run (:information_source: use [Flusberg et al. 2010](http://www.nature.com/nmeth/journal/v7/n6/pdf/nmeth.1459.pdf) article to answer this question).
