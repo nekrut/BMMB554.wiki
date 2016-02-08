@@ -12,7 +12,7 @@ Year | Publication
 2010 | [Properties of 454 data - Balzer et al.](http://bioinformatics.oxfordjournals.org/content/26/18/i420.full.pdf+html)
 
 ### Homework
-Provide the sequence described by [this flowgram](http://www.bx.psu.edu/~boris/bmmb554/flowgram-homework.pdf). Hint: the sequence is between 30 and 80 nucleotides long. Contact Boris if you have any questions.
+Provide the sequence described by [this flowgram](http://www.bx.psu.edu/~boris/bmmb554/flowgram-homework.pdf). Hint: the sequence is between 30 and 80 nucleotides long. Contact me if you have any questions.
 
 ## 2: Illumina sequencing: Chemistry and Molecular Biology | [Video](https://vimeo.com/121178846) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-illumina#) 
 
@@ -27,7 +27,16 @@ Year | Publication
 ### Homework 
 **Contrast 454 and Illumina sequencing technologies side by side** (strategy, chemistry, output, uses, etc.). **Additionally**, answer the following: **Why does Illumina output reads of the same length, unlike 454?**
 
-## 3: PacBio Single Molecule Sequencing | [Video](https://vimeo.com/121267426) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-pacific-biosceinces#) 
+## 3: IonTorrent semiconductor-based sequencing | [Video](
+
+### Reading
+Year | Publication
+----:|:------------
+2011 | [Semiconmductor non-optical sequencing - Rothberg et al.](http://www.nature.com/nature/journal/v475/n7356/full/nature10242.html)
+2011 | [Ion Torrent, Illumina, PacBio comparison - Quail et al.](http://www.biomedcentral.com/content/pdf/1471-2164-13-341.pdf)
+2013 | [Improving Ion Torrent Error Rates - Golar and Medvedev](http://bioinformatics.oxfordjournals.org/content/29/13/i344.full.pdf)
+
+## 3: PacBio Single Molecule Sequencing | [Video](https://vimeo.com/121289100) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-ion-torrent#) 
 
 ### Reading
 Year | Publication | :heavy_exclamation_mark:
