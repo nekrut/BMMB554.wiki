@@ -33,7 +33,7 @@ Year | Publication
 2011 | [Ion Torrent, Illumina, PacBio comparison - Quail et al.](http://www.biomedcentral.com/content/pdf/1471-2164-13-341.pdf)
 2013 | [Improving Ion Torrent Error Rates - Golar and Medvedev](http://bioinformatics.oxfordjournals.org/content/29/13/i344.full.pdf)
 
-## 4: PacBio Single Molecule Sequencing | [Video](https://vimeo.com/121289100) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-ion-torrent#) 
+## 4: PacBio Single Molecule Sequencing | [Video](https://vimeo.com/121267426) | [Slides](https://speakerdeck.com/nekrut/ngs-technologies-ion-torrent#) 
 
 ### Reading
 Year | Publication | :heavy_exclamation_mark:
