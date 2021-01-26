@@ -40,31 +40,32 @@ Tools for working with data.
 | :one: | **BLOCK 1** | **ESSENTIAL TOOLS** |
 | 1 | Colaboratory | Getting to know our main tool for this course |
 | 2 | Python | Fundamental concepts of Python programming language |
-| 3 | NumPy| Working with arrays |
-| 4 | Pandas | Dataframes for data intensive computing |
-| 5 | Seaborn/MatPlotLib | Looking at the data |
-| 6 | Galaxy basics | Introduction into Galaxy Platform |
-| 7 | Advanced Galaxy | Complex analyses with large datasets |
+| 3 | Pandas I | Dataframes for data intensive computing |
+| 4 | Pandas II | Aggregating, combining, and reshaping |
+| 5 | NumPy| Working with arrays |
+| 6 | Seaborn/MatPlotLib | Looking at the data |
+| 7 | Galaxy basics | Introduction into Galaxy Platform |
+| 8 | Advanced Galaxy | Complex analyses with large datasets |
 | :two: | **BLOCK 2** | **DATA GENERATION** |
-| 8 | History of sequencing | From Miescher to Sanger |
-| 9 | Array amplification + reversible termination (Illumina) | Short reads and their applications |
-| 10 | Single molecule sequencing with ZMWs (PacBio) | Long reads and their applications |
-| 11 | Single molecule sequencing with nanopores (ONT) | Longer reads and their applications |
-| 12 | Genome sequencing and assembly | From reads to genomes |
-| 13 | Transcriptomics: Bulk and SC | What's expressed? |
-| 14 | Variation | Detecting differences between populations and individuals |  
+| 9 | History of sequencing | From Miescher to Sanger |
+| 10 | Array amplification + reversible termination (Illumina) | Short reads and their applications |
+| 11 | Single molecule sequencing with ZMWs (PacBio) | Long reads and their applications |
+| 12 | Single molecule sequencing with nanopores (ONT) | Longer reads and their applications |
+| 13 | Genome sequencing and assembly | From reads to genomes |
+| 14 | Transcriptomics: Bulk and SC | What's expressed? |
+| 15 | Variation | Detecting differences between populations and individuals |  
 | :three:   | **BLOCK 3** | **COMPUTATIONAL BIOLOGY** |
-| 15 | Alignment | Aligning sequences |
-| 16 | Mapping | Mapping sequences |
-| 17 | Assembly | Assembling sequences | 
-| 18 | Stat I | Statistical fundamentals I |
-| 19 | Stat II | Statistical fundamentals II |
+| 16 | Alignment | Aligning sequences |
+| 17 | Mapping | Mapping sequences |
+| 18 | Assembly | Assembling sequences | 
+| 19 | Stat I | Statistical fundamentals I |
+| 20 | Stat II | Statistical fundamentals II |
 | :four: | **BLOCK 4** | **PUTTING IT ALL TOGETHER** |
-| 20 | Biology of coronaviruses | nCoV has very sophisticated machinery |
-| 21 | Where is the data | Accessing nCoV assemblies and raw reads |
-| 22 | Variation analysis | What is the extent of nCoV variation |
-| 23 | Reproducibility | Making you analyses reproducible by others |
-| 24 | Transparency | Conveying you strategy and results |
+| 21 | Biology of coronaviruses | nCoV has very sophisticated machinery |
+| 22 | Where is the data | Accessing nCoV assemblies and raw reads |
+| 23 | Variation analysis | What is the extent of nCoV variation |
+| 24 | Reproducibility | Making you analyses reproducible by others |
+| 25 | Transparency | Conveying you strategy and results |
 
 ## Final Project
 
